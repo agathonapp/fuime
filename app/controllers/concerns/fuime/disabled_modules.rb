@@ -34,6 +34,12 @@ module Fuime
       "checks",
       "check_deposits",
       "wires",
+      # Wise is outbound international transfer — the same category as wires,
+      # and it was the one member of it not on this list. Reaching it raised
+      # Faraday::BadRequestError from the live Wise API call in
+      # WiseTransfer#... rather than being refused, so the block was both a
+      # policy gap and a 500.
+      "wise_transfers",
       "disbursements",
 
       # NOTE: reimbursements are deliberately NOT here. FUIME_HACKATHON_SPEC
