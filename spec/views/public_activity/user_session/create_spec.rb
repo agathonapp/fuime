@@ -93,6 +93,12 @@ RSpec.describe "public_activity/user_session/_create", type: :view do
 
   # The `|| "an account"` fallback belongs to a session with no user row at all
   # — the shape `SessionsHelper#create_session` builds before a login resolves.
+  #
+  # `create_login_activity` is gated on `user(allow_unverified: true).present?`
+  # (see User::Session), so such a session records nothing on its own. The
+  # activity is built directly here to reach the fallback branch; if a future
+  # change ever lets a user-less session log an activity, this is the assertion
+  # that keeps the feed rendering.
   context "when the impersonated session has no user at all" do
     let(:session) do
       create(
@@ -105,7 +111,18 @@ RSpec.describe "public_activity/user_session/_create", type: :view do
     end
 
     it "falls back to a placeholder rather than raising" do
-      expect { render_activity_for(session, current_user: admin) }.not_to raise_error
+      activity = session.create_activity(
+        key: "user_session.create",
+        owner: admin,
+        recipient: admin,
+      )
+
+      expect {
+        render(
+          partial: "public_activity/user_session/create",
+          locals: { activity:, current_user: admin }
+        )
+      }.not_to raise_error
 
       expect(rendered).to include("impersonated")
       expect(rendered).to include("an account")
