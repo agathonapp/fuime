@@ -4,7 +4,7 @@ require "rails_helper"
 
 # Fuime: these figures are shown to a teenager and their parent as tax
 # guidance, so the arithmetic is verified against hand-computed values.
-# See docs/fuime/PRODUCTION_READINESS.md §1.6.
+# See docs/fuime/archive/PRODUCTION_READINESS.md §1.6.
 RSpec.describe Fuime::TaxTrackerService do
   let(:event) { create(:event) }
 

@@ -46,7 +46,7 @@ class Event
     # knowing rather than discovering.
     #
     # This is the STANDARD/default rate. The other tiers are deliberately not
-    # collapsed into it — see docs/fuime/MOR_MIGRATION_PLAN.md §8.3 D1 for the
+    # collapsed into it — see docs/fuime/archive/MOR_MIGRATION_PLAN.md §8.3 D1 for the
     # open question about whether the ladder survives the brief's "5% flat, one
     # number teens understand".
     FALLBACK_REVENUE_FEE = 0.05
@@ -115,7 +115,7 @@ class Event
     #
     # To enable: create the agreement in Fuime's own DocuSeal account, set
     # FUIME_DOCUSEAL_TEMPLATE_ID to its id, and set the DOCUSEAL credential.
-    # See docs/fuime/DOCUSEAL_SETUP.md.
+    # See docs/fuime/archive/DOCUSEAL_SETUP.md.
     def contract_docuseal_template_id
       ENV["FUIME_DOCUSEAL_TEMPLATE_ID"].presence
     end

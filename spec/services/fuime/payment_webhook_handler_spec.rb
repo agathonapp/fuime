@@ -4,7 +4,7 @@ require "rails_helper"
 
 # Fuime: this handler writes to business ledgers from an external webhook, so
 # idempotency and reversal handling are correctness-critical.
-# See docs/fuime/PRODUCTION_READINESS.md §1.4.
+# See docs/fuime/archive/PRODUCTION_READINESS.md §1.4.
 RSpec.describe Fuime::PaymentWebhookHandler do
   # A plan that actually charges. The factory defaults to FeeWaived (0%), and
   # these examples are about how a fee is posted — on a fee-waived venture the

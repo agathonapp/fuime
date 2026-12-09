@@ -30,7 +30,7 @@ RSpec.describe LoginsController do
     # Fuime: the marketing site's primary CTA lands here with ?signup=true, so
     # the page has to read like signing up, and its one promise about parents
     # has to be true for the money model that is on
-    # (docs/fuime/ONBOARDING_PLAN.md §4.1 screen 2).
+    # (docs/fuime/archive/ONBOARDING_PLAN.md §4.1 screen 2).
     context "when arriving to sign up" do
       it "reads like sign-up and, under merchant-of-record, says a teen sells once Fuime approves, before a guardian signs" do
         allow(Fuime::Features).to receive(:merchant_of_record?).and_return(true)

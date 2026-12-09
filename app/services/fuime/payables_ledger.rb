@@ -53,7 +53,7 @@
 # not add up to what they are owed. A residual that grows is a signal that a new
 # money path needs naming here; it is not a rounding bin.
 #
-# See docs/fuime/MOR_MIGRATION_PLAN.md §3.4.
+# See docs/fuime/archive/MOR_MIGRATION_PLAN.md §3.4.
 module Fuime
   class PayablesLedger
     # Fuime pays on a fixed cadence, and the cadence is the product.

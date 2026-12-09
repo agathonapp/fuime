@@ -117,7 +117,7 @@ Rails.application.routes.draw do
   # like /guardian/:id — the recipient may not have a session yet.
   get "waitlist_invites/:token", to: "waitlist_invites#show", as: :waitlist_invite
 
-  # Fuime: the family setup wizard (docs/fuime/ONBOARDING_WIZARD_SPEC.md).
+  # Fuime: the family setup wizard (docs/fuime/archive/ONBOARDING_WIZARD_SPEC.md).
   #
   # Both entry orders, one controller: a teen who starts alone and invites a
   # parent, and a parent who sets the family up and invites the teen. Under
@@ -446,7 +446,7 @@ Rails.application.routes.draw do
     # FEATURE_SPONSOR_BANKING to bring it back.
     #
     # Fuime's money-out is Fuime::PayoutBatch / PayoutRequest to a
-    # guardian-owned bank account. See docs/fuime/MOR_WEBHOOK_PASS.md.
+    # guardian-owned bank account. See docs/fuime/archive/MOR_WEBHOOK_PASS.md.
     #
     # get "reimbursements", to: "my#reimbursements", as: :my_reimbursements
     # get "reimbursements_icon", to: "my#reimbursements_icon", as: :my_reimbursements_icon
@@ -1177,7 +1177,7 @@ Rails.application.routes.draw do
   # Fuime: these three used to redirect to hackclub.com and help.hcb.hackclub.com.
   # Pointing Fuime's own users at another organisation's privacy policy is a
   # misrepresentation, and it has to be closed before a single real signup
-  # (docs/fuime/LAUNCH_SPEC.md §1.3). They are now Fuime's own documents.
+  # (docs/fuime/archive/LAUNCH_SPEC.md §1.3). They are now Fuime's own documents.
   get "privacy", to: "static_pages#privacy"
   get "terms", to: "static_pages#terms"
   get "guardian-agreement", to: "static_pages#guardian_agreement", as: :guardian_agreement

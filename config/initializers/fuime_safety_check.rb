@@ -87,7 +87,7 @@ Rails.application.config.after_initialize do
     warnings << <<~MSG.strip
       STRIPE_MODE=live — Fuime is configured to move REAL money.
       Confirm the money-transmission structure is legally settled before
-      accepting payments (docs/fuime/PRODUCTION_READINESS.md §1.5).
+      accepting payments (docs/fuime/archive/PRODUCTION_READINESS.md §1.5).
     MSG
   else
     # Test mode in production is the intended interim posture, but it must never
@@ -282,7 +282,7 @@ Rails.application.config.after_initialize do
         If you are trying to run the merchant-of-record model (the current
         architecture), you want this flag OFF — money reaching Fuime is Fuime's own
         revenue and what an operator is owed is a payable, not a deposit.
-        See docs/fuime/MOR_MIGRATION_PLAN.md.
+        See docs/fuime/archive/MOR_MIGRATION_PLAN.md.
       MSG
     else
       warnings << <<~MSG.strip
@@ -331,7 +331,7 @@ Rails.application.config.after_initialize do
         code is unlicensed money transmission (18 U.S.C. § 1960; CLAUDE.md L1).
 
         Set FUIME_MOR_COUNSEL_MEMO to a reference for the advice that says the
-        structure holds — see docs/fuime/MOR_MIGRATION_PLAN.md §7 Q1, Q2 and Q4 for
+        structure holds — see docs/fuime/archive/MOR_MIGRATION_PLAN.md §7 Q1, Q2 and Q4 for
         the questions it must answer.
       MSG
     else

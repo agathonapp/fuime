@@ -49,14 +49,14 @@ module Fuime
     # Under the umbrella merchant-of-record model this flag being OFF is what makes
     # the model true: money reaching Fuime's Stripe balance is Fuime's own revenue
     # from its own sale, and what an operator is owed is a PAYABLE, not a balance
-    # they have on deposit with us. See docs/fuime/MOR_MIGRATION_PLAN.md §1.
+    # they have on deposit with us. See docs/fuime/archive/MOR_MIGRATION_PLAN.md §1.
     SPONSOR_BANKING = "FEATURE_SPONSOR_BANKING"
 
     # Is Fuime LLC the legal seller of what operators sell?
     #
     # Gates the umbrella merchant-of-record model: customer payments landing in
     # Fuime's own Stripe balance, operators paid afterwards as vendors on a
-    # cadence. See docs/fuime/MOR_MIGRATION_PLAN.md §8.
+    # cadence. See docs/fuime/archive/MOR_MIGRATION_PLAN.md §8.
     #
     # ── Why this needs a flag of its own ────────────────────────────────────────
     #
@@ -110,7 +110,7 @@ module Fuime
           This requires the merchant-of-record model, which is off
           (#{MERCHANT_OF_RECORD} is not enabled). Fuime is not configured as the
           legal seller, so a payment collected here would be a third party's money.
-          See docs/fuime/MOR_MIGRATION_PLAN.md §8.
+          See docs/fuime/archive/MOR_MIGRATION_PLAN.md §8.
         MSG
       end
 
@@ -125,7 +125,7 @@ module Fuime
 
         raise Disabled, <<~MSG.squish
           This requires sponsor banking, which is off. Fuime does not hold customer
-          funds (#{SPONSOR_BANKING} is not enabled). See docs/fuime/MOR_MIGRATION_PLAN.md.
+          funds (#{SPONSOR_BANKING} is not enabled). See docs/fuime/archive/MOR_MIGRATION_PLAN.md.
         MSG
       end
 

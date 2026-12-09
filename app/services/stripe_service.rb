@@ -2,7 +2,7 @@
 
 module StripeService
   # Fuime: upstream hardcodes :live in production. Fuime is not yet licensed to
-  # move real money (see docs/fuime/PRODUCTION_READINESS.md §1.5), so production
+  # move real money (see docs/fuime/archive/PRODUCTION_READINESS.md §1.5), so production
   # must be able to run against test-mode Stripe. STRIPE_MODE selects explicitly.
   #
   # Going live is a deliberate act: set STRIPE_MODE=live *and* provide

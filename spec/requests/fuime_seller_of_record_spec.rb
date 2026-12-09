@@ -8,7 +8,7 @@ require "rails_helper"
 # balance. That is Fuime's own revenue — and so lawful without a money-transmitter
 # licence — only if Fuime is genuinely the seller: Fuime's terms of sale, Fuime's
 # name on the receipt, Fuime carrying the refund and chargeback obligation
-# (docs/fuime/MOR_RISK_ACCEPTANCE.md §2 Q1).
+# (docs/fuime/archive/MOR_RISK_ACCEPTANCE.md §2 Q1).
 #
 # Until 2026-08-19 that claim appeared ONLY in operator-facing and admin copy.
 # Every screen asserting "Fuime LLC is the seller of record" faced an operator or

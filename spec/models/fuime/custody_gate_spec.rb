@@ -14,7 +14,7 @@ require "rails_helper"
 #
 # Blocking the controllers would have left both of those answering yes.
 #
-# See docs/fuime/MOR_MIGRATION_PLAN.md §1 C2 and C3.
+# See docs/fuime/archive/MOR_MIGRATION_PLAN.md §1 C2 and C3.
 RSpec.describe "custody gate" do
   describe "Event#can_front_balance?" do
     # The column is what upstream uses to decide fronting per-org. Fuime keeps it

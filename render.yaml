@@ -103,7 +103,7 @@ services:
         sync: false
       # Stripe mode. Fuime defaults to test mode everywhere, including
       # production, because the money-transmission structure is not yet
-      # legally settled (docs/fuime/PRODUCTION_READINESS.md §1.5).
+      # legally settled (docs/fuime/archive/PRODUCTION_READINESS.md §1.5).
       # Set to "live" ONLY alongside STRIPE__LIVE__* credentials.
       # Live as of 2026-08-19: the Stripe account is approved and Founders Weekend
       # (2026-08-21) sells for real. Set HERE rather than in the dashboard — this

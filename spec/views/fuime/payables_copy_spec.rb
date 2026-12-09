@@ -28,7 +28,7 @@ require "rails_helper"
 # and "balance" is the accurate word. Narrowing the rule to where it is true is
 # what keeps it enforceable.
 #
-# See docs/fuime/MOR_MIGRATION_PLAN.md §3.4 and §3.9.
+# See docs/fuime/archive/MOR_MIGRATION_PLAN.md §3.4 and §3.9.
 RSpec.describe "operator-facing payables copy" do
   # Templates an operator or guardian reaches, that display money owed.
   operator_templates = %w[

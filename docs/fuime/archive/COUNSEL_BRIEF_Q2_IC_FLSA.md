@@ -28,7 +28,7 @@ Secondary (only if time): light read on Q1 (MTL / "own revenue") and Q4 (Stripe 
 
 Fuime is a for-profit platform for **teen-run businesses** (services + digital goods). Customers buy through Fuime. **Fuime LLC is merchant of record**: Fuime's name on the sale, Fuime bears refunds/chargebacks, money settles to Fuime's Stripe balance, Fuime pays operators later as vendors (weekly batches, holds/reserves). Teens set their own prices and serve their own customers. A parent/guardian is linked for consent and is the **legal obligor** on operator debts / clawbacks. Destination bank account for payouts may be parent, joint, or teen, but **guardian must approve the destination before first payout**. Fuime does **not** hold customer deposits, issue cards against payables, or offer a spendable balance.
 
-Forked from Hack Club HCB (nonprofit fiscal sponsor model). That protection does **not** transfer; MoR is the chosen for-profit structure. Risk acceptance without counsel is recorded in `docs/fuime/MOR_RISK_ACCEPTANCE.md` (active as of 2026-08-19).
+Forked from Hack Club HCB (nonprofit fiscal sponsor model). That protection does **not** transfer; MoR is the chosen for-profit structure. Risk acceptance without counsel is recorded in `docs/fuime/archive/MOR_RISK_ACCEPTANCE.md` (active as of 2026-08-19).
 
 ---
 
@@ -74,10 +74,10 @@ Question for counsel: does "guardian legal payee + teen earned the income" creat
 
 ## 6. Documents already in repo (read if useful)
 
-- `docs/fuime/MOR_MIGRATION_PLAN.md` — plan of record; §0.2 MoR theory; §7 Q1–Q4; §8 launch shape
-- `docs/fuime/MOR_RISK_ACCEPTANCE.md` — active self-acceptance; Q2 called highest risk
+- `docs/fuime/archive/MOR_MIGRATION_PLAN.md` — plan of record; §0.2 MoR theory; §7 Q1–Q4; §8 launch shape
+- `docs/fuime/archive/MOR_RISK_ACCEPTANCE.md` — active self-acceptance; Q2 called highest risk
 - `docs/fuime/LEGAL_RESEARCH.md` — AI research brief (not advice); §1 minors running businesses / FLSA danger zones
-- `docs/fuime/WHOP_EVALUATION.md` — substrate decision: stay on Stripe
+- `docs/fuime/archive/WHOP_EVALUATION.md` — substrate decision: stay on Stripe
 
 ---
 

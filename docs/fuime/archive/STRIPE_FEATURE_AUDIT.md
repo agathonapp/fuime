@@ -488,5 +488,5 @@ then make money-out real."
 - Did not change product behavior.
 
 If a later session exercises Stripe, start with
-`docs/fuime/MOR_WEBHOOK_PASS.md` for money-in and this file for
+`docs/fuime/archive/MOR_WEBHOOK_PASS.md` for money-in and this file for
 "what is leftover."

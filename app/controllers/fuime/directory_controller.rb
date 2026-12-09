@@ -17,7 +17,7 @@
 # own pricing, clients and hours — we never route work to them or set rates."
 # A directory that matches, ranks or scores is doing exactly that, and ranking by
 # a quality metric Fuime enforces is the evidence an examiner looks for.
-# See docs/fuime/MOR_MIGRATION_PLAN.md §8.3 D2.
+# See docs/fuime/archive/MOR_MIGRATION_PLAN.md §8.3 D2.
 #
 # The exposure is smaller under Stripe Connect, where the guardian is the
 # merchant and operators are not Fuime's vendors at all — but the rules cost

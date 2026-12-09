@@ -32,7 +32,7 @@ The five hard constraints that force this shape:
    funds are Hack Club's own; a for-profit Fuime holding customers' money at Column would be
    a BaaS/FBO program requiring a compliance program, audits, ~9–18 months, and full
    SSN-based KYC of every parent — realistically unavailable to a pre-launch startup
-   post-Synapse. `docs/fuime/PRODUCTION_READINESS.md` already says this; the research confirms it.
+   post-Synapse. `docs/fuime/archive/PRODUCTION_READINESS.md` already says this; the research confirms it.
 
 2. **"No SSN" is impossible for live money.** Bank CIP (31 CFR 1020.220) requires a
    taxpayer ID (SSN/ITIN) for every U.S.-person account holder — a passport/birth-certificate

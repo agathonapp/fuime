@@ -279,7 +279,7 @@ try {
     //
     // The app is open: anyone can create an account. For a while the only thing
     // these pages offered was a waitlist form, which parked every warm visitor
-    // in Redis (docs/fuime/ONBOARDING_PLAN.md §1 #1). The primary button now
+    // in Redis (docs/fuime/archive/ONBOARDING_PLAN.md §1 #1). The primary button now
     // goes to /get-started, "Log in" is on every page, and the waitlist remains
     // only as the form for schools, teachers and closed cohorts — so no page
     // may imply a queue, and no capture form may still be tagged as a

@@ -6,7 +6,7 @@
 # not Connect. The charge is on Fuime's platform account; the webhook is
 # POST /fuime/webhooks/stripe; the recorder is Fuime::PaymentWebhookHandler.
 #
-# Full walkthrough: docs/fuime/MOR_WEBHOOK_PASS.md
+# Full walkthrough: docs/fuime/archive/MOR_WEBHOOK_PASS.md
 #
 #   rake fuime:mor_webhook_pass:listen     # print the stripe listen command
 #   rake fuime:mor_webhook_pass:charge     # platform PI → handler → pending lines
@@ -64,7 +64,7 @@ namespace :fuime do
         #    "more from recent sales" note on the balance. Then:
         #      SLUG=<slug> rake fuime:mor_webhook_pass:settle
 
-        See docs/fuime/MOR_WEBHOOK_PASS.md
+        See docs/fuime/archive/MOR_WEBHOOK_PASS.md
       TXT
     end
 

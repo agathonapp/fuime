@@ -347,7 +347,7 @@ class Guardianship < ApplicationRecord
   # precondition fails — callers should surface #activation_blockers.
   #
   # NOTE: this records agreement to Fuime's guardian terms. Identity
-  # verification is NOT yet implemented (docs/fuime/PRODUCTION_READINESS.md
+  # verification is NOT yet implemented (docs/fuime/archive/PRODUCTION_READINESS.md
   # §1.2) — until it is, an accepted guardianship proves control of an email
   # address and a self-asserted birthday, not a verified parental relationship.
   # `notify_minor:` exists for the parent-first path. The mail it gates

@@ -37,7 +37,7 @@ module Fuime
     # `checkout.session.completed` used to silently drop every first sale: we
     # ignored that event to avoid double-posting, and if `payment_intent.succeeded`
     # was not registered nothing ever landed. Either success event is now
-    # sufficient; both together are a no-op. See docs/fuime/MOR_WEBHOOK_PASS.md.
+    # sufficient; both together are a no-op. See docs/fuime/archive/MOR_WEBHOOK_PASS.md.
     HANDLED_TYPES = %w[
       payment_intent.succeeded
       checkout.session.completed

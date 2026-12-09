@@ -4,7 +4,7 @@ require "rails_helper"
 
 # Fuime: modules Fuime doesn't offer must be blocked at the request level, not
 # merely hidden from the navigation.
-# See docs/fuime/PRODUCTION_READINESS.md §2.3.
+# See docs/fuime/archive/PRODUCTION_READINESS.md §2.3.
 RSpec.describe AchTransfersController, type: :controller do
   include SessionSupport
 
