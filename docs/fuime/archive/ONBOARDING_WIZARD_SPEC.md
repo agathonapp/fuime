@@ -67,7 +67,7 @@ Synthesised from Design 2 (majority winner, two of three judges; highest on cons
 Declare immediately after `get "waitlist_invites/:token"` (line 82) — i.e. before `/learn` and every `/:event_slug/…` route (first at ~line 150) and before `resources :events, path: "/"` (line 1299) — so `setup` and `join` are never read as venture slugs.
 
 ```ruby
-# Fuime: the family setup wizard (docs/fuime/ONBOARDING_PLAN.md §4, §5 E1; C1 partly).
+# Fuime: the family setup wizard (docs/fuime/archive/ONBOARDING_PLAN.md §4, §5 E1; C1 partly).
 # Both paths, one controller. The teen's last form step is `family`, not `parent`, so
 # /setup/parent can never be swallowed by the teen :step segment.
 get  "setup",              to: "fuime/onboarding#start",       as: :setup
@@ -529,7 +529,7 @@ For `guardianship.active? && minor.onboarding?`: status line "Signed {agreement_
 | `app/views/application/_footer.html.erb` | the disclosure `<p>` (lines 44–49) moves verbatim into **NEW `app/views/application/_status_disclosure.html.erb`**; `_footer` renders it. `status_disclosure_spec` bytes preserved. |
 | `app/controllers/concerns/fuime/guardianship_enforcement.rb` | allowlist entries (§3). |
 | `config/initializers/friendly_id.rb` | reserved words `setup`, `join`. |
-| `docs/fuime/ONBOARDING_PLAN.md` | §5: E1 shipped (with the `active` + `initiated_by` decision replacing `awaiting_minor`); C1 partly shipped (name on accept, skip redirect; `?k=` pending, reuse `SignedLinkSignIn`). |
+| `docs/fuime/archive/ONBOARDING_PLAN.md` | §5: E1 shipped (with the `active` + `initiated_by` decision replacing `awaiting_minor`); C1 partly shipped (name on accept, skip redirect; `?k=` pending, reuse `SignedLinkSignIn`). |
 | `docs/fuime/UPSTREAM_DIVERGENCE.md`, `docs/fuime/SETUP_NOTES.md` | one row per change; handoff note. |
 
 Untouched by rule: `Event::Application` (model), `Event::ApplicationsController`, `Fuime::FounderAdmission`, `Fuime::GuardianInviteService`, `User#attest_*`, every `guardianships/agreements/*` partial, `CURRENT_AGREEMENT_VERSION`, `fuime_product`/`apply` layouts, ledger, `HcbCode`, `Event` names.
@@ -673,7 +673,7 @@ Never on any wizard page, the parent signup variant, or either mail: `bank`, `ba
 
 **New**: `app/controllers/fuime/onboarding_controller.rb`, `app/controllers/fuime/family_invites_controller.rb`, `app/controllers/concerns/signed_link_sign_in.rb`, `app/lib/fuime/cohort_stamp.rb`, `app/lib/fuime/minor_mail_window.rb`, `app/lib/fuime/playground_mail_interceptor.rb`, `app/services/fuime/family_invite_service.rb`, `app/mailers/fuime/family_mailer.rb`, `app/views/fuime/family_mailer/teen_join.{html,text}.erb`, `app/views/layouts/fuime_setup.html.erb`, `app/views/fuime/onboarding/_rail.html.erb`, `app/views/fuime/onboarding/teen/{you,business,name,family,done}.html.erb`, `app/views/fuime/onboarding/parent/{teen,sign,done}.html.erb`, `app/views/fuime/family_invites/wrong_account.html.erb`, `app/views/guardianships/_agreement_box.html.erb`, `app/views/application/_status_disclosure.html.erb`, `app/assets/stylesheets/components/_wizard.scss`, `app/javascript/controllers/wizard_controller.js`, `config/initializers/fuime_playground_mail.rb`, `db/migrate/<ts>_add_initiated_by_to_guardianships.rb`, the specs in §15.
 
-**Edited**: `config/routes.rb`, `config/initializers/friendly_id.rb`, `app/controllers/application_controller.rb`, `app/controllers/logins_controller.rb`, `app/views/logins/new.html.erb`, `app/controllers/waitlist_invites_controller.rb`, `app/controllers/guardianships_controller.rb`, `app/views/guardianships/{show,index}.html.erb`, `app/views/application/_footer.html.erb`, `app/policies/guardianship_policy.rb`, `app/models/guardianship.rb`, `app/models/user.rb` (enum value), `app/controllers/concerns/fuime/guardianship_enforcement.rb`, `app/services/fuime/playground.rb`, `app/controllers/admin/playground_controller.rb`, `app/views/admin/playground/show.html.erb`, `app/assets/stylesheets/application.scss`, `site/server.js` (+ `site/parents.html` CTA, optional until `/parents` reopens), `docs/fuime/ONBOARDING_PLAN.md`, `docs/fuime/UPSTREAM_DIVERGENCE.md`, `docs/fuime/SETUP_NOTES.md`.
+**Edited**: `config/routes.rb`, `config/initializers/friendly_id.rb`, `app/controllers/application_controller.rb`, `app/controllers/logins_controller.rb`, `app/views/logins/new.html.erb`, `app/controllers/waitlist_invites_controller.rb`, `app/controllers/guardianships_controller.rb`, `app/views/guardianships/{show,index}.html.erb`, `app/views/application/_footer.html.erb`, `app/policies/guardianship_policy.rb`, `app/models/guardianship.rb`, `app/models/user.rb` (enum value), `app/controllers/concerns/fuime/guardianship_enforcement.rb`, `app/services/fuime/playground.rb`, `app/controllers/admin/playground_controller.rb`, `app/views/admin/playground/show.html.erb`, `app/assets/stylesheets/application.scss`, `site/server.js` (+ `site/parents.html` CTA, optional until `/parents` reopens), `docs/fuime/archive/ONBOARDING_PLAN.md`, `docs/fuime/UPSTREAM_DIVERGENCE.md`, `docs/fuime/SETUP_NOTES.md`.
 
 ## 17. Migrations
 
@@ -729,7 +729,7 @@ One, additive: `AddInitiatedByToGuardianships` (`initiated_by :integer, default:
 - app/views/admin/playground/show.html.erb — EDIT: Priya card and narrative
 - app/assets/stylesheets/application.scss — EDIT: @import 'components/wizard'
 - site/server.js — EDIT: /family → app /users/auth?signup=true&return_to=%2Fsetup%2Fparent (site/parents.html CTA optional until /parents reopens)
-- docs/fuime/ONBOARDING_PLAN.md — EDIT: E1 shipped as active+initiated_by (awaiting_minor retired); C1 partly shipped
+- docs/fuime/archive/ONBOARDING_PLAN.md — EDIT: E1 shipped as active+initiated_by (awaiting_minor retired); C1 partly shipped
 - docs/fuime/UPSTREAM_DIVERGENCE.md — EDIT: one row per change above
 - docs/fuime/SETUP_NOTES.md — EDIT: handoff note
 - spec/requests/fuime_setup_teen_flow_spec.rb — NEW

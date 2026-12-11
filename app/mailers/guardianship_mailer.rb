@@ -16,7 +16,7 @@ class GuardianshipMailer < ApplicationMailer
     @support_email = OPERATIONS_EMAIL
 
     # Keep From on no-reply@<domain> — Resend is documented against that
-    # mailbox (docs/fuime/LAUNCH_SPEC.md §3.4). Reply-To is a real inbox so
+    # mailbox (docs/fuime/archive/LAUNCH_SPEC.md §3.4). Reply-To is a real inbox so
     # "reply to this email" in the body is not a dead letter, and so filters
     # do not treat a no-reply From with no Reply-To as a spoofed blast.
     #

@@ -4,7 +4,7 @@ require "rails_helper"
 
 # Fuime: the parent-invite email is the only way a guardian learns they have
 # something to sign. Deliverability is mostly DNS/ESP (Resend + SPF/DKIM/DMARC
-# on fuime.com — see docs/fuime/LAUNCH_SPEC.md §3.4), but the message itself
+# on fuime.com — see docs/fuime/archive/LAUNCH_SPEC.md §3.4), but the message itself
 # used to look like a blast: no-reply From with no Reply-To, HTML-only, a
 # subject that said the child "needs you to sign their account", and a button
 # whose URL was not also in the body as text.

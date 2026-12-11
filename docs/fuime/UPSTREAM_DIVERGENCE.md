@@ -8168,3 +8168,19 @@ providers before turning paging back on.
 **Files:** `app/services/fuime/oncall/pager.rb`, `app/jobs/fuime/ops_digest_job.rb`,
 `app/views/admin/oncall.html.erb`, `config/schedule.yml`, `docs/fuime/ONCALL.md`,
 `spec/services/fuime/oncall_spec.rb`, `spec/mailers/fuime_ops_alerting_spec.rb`
+
+## 2026-12-09: Legacy banner and docs archive
+
+**What:** Added a LEGACY notice to the top of `CLAUDE.md` saying new work goes to fuime-platform.
+Moved 29 superseded docs and `FUIME_HACKATHON_SPEC.md` to `docs/fuime/archive/` and rewrote
+`docs/fuime/README.md` as a short index. Every `docs/fuime/<doc>` path that pointed at a moved
+doc now reads `docs/fuime/archive/<doc>` (one-line path changes in comments and admin-only strings;
+no behaviour change). This log and `known-failures.md` were left untouched.
+Branches: the repo now keeps only `main`; unmerged work is saved as `archive/*` tags.
+
+**Why:** Agents and people kept reading plans for money models Fuime has left (Connect, MoR) as current.
+
+**Files:** `CLAUDE.md`, `README.md`, `docs/fuime/README.md`, `docs/fuime/archive/*`, and path
+comments in files under `app/`, `config/`, `lib/tasks/`, `spec/`, `site/`, plus `Gemfile`, `render.yaml`,
+`.env.development.example`. Migrations were left alone (Rule 5), so four migration comments still
+name the old `docs/fuime/` paths; the docs are one folder down in `archive/`.

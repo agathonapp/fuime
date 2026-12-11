@@ -17,7 +17,7 @@
 #   * Quarterly estimated payments are surfaced as a warning but not computed.
 #
 # A CPA has NOT yet reviewed these calculations
-# (docs/fuime/PRODUCTION_READINESS.md §1.6).
+# (docs/fuime/archive/PRODUCTION_READINESS.md §1.6).
 module Fuime
   class TaxTrackerService
     # A taxpayer owes self-employment tax once NET EARNINGS reach $400.

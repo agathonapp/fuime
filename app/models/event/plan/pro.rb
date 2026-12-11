@@ -59,7 +59,7 @@ class Event
       #
       # Deliberately NOT applied here: pricing is the founder's decision and this
       # file should implement it, not quietly correct it. See
-      # docs/fuime/MOR_MIGRATION_PLAN.md §8.6 for the numbers and the options.
+      # docs/fuime/archive/MOR_MIGRATION_PLAN.md §8.6 for the numbers and the options.
       # Fuime: the same rate as Free (2026-08-21), deliberately.
       #
       # This was 3% against Free's 7%, which meant the family plan CUT Fuime's

@@ -111,7 +111,7 @@ class HcbCode < ApplicationRecord
   # personal information in them — were delivered to Hack Club's inbound parser.
   # Fuime has no inbound parser yet, so this is nil and callers hide the
   # feature rather than advertise an address that discards receipts.
-  # (docs/fuime/PRODUCTION_READINESS.md §2.4)
+  # (docs/fuime/archive/PRODUCTION_READINESS.md §2.4)
   def receipt_upload_email
     return nil if ENV["FUIME_RECEIPT_PARSE_DOMAIN"].blank?
 

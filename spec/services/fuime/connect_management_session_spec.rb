@@ -6,7 +6,7 @@ require "rails_helper"
 # Dashboard a guardian deliberately does not have.
 #
 # Every example here guards a rule that is invisible in the rendered page but
-# decides whether one of Fuime's promises is real. See docs/fuime/EMBEDDED_CONNECT.md.
+# decides whether one of Fuime's promises is real. See docs/fuime/archive/EMBEDDED_CONNECT.md.
 RSpec.describe Fuime::ConnectOnboardingService, "management sessions" do
   let(:venture) { create(:event) }
   let(:guardian) { create(:user, birthday: 40.years.ago.to_date) }

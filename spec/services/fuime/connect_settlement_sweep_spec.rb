@@ -4,7 +4,7 @@ require "rails_helper"
 
 # Fuime: the sweep that gives pending Connect ledger lines their settled twins.
 # The gap it closes was found empirically: a real $25 test charge produced a
-# pending line and a venture balance of $0.00, forever (docs/fuime/STRIPE_PASS.md).
+# pending line and a venture balance of $0.00, forever (docs/fuime/archive/STRIPE_PASS.md).
 RSpec.describe Fuime::ConnectSettlementSweep do
   include HcbShortCodeIsolation
 

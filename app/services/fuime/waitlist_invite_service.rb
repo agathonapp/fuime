@@ -2,7 +2,7 @@
 
 # Fuime: admit a marketing-site waitlist address into the app.
 #
-# G1 (docs/fuime/TEEN_GROWTH_GAPS.md): warm leads sat in Redis and an admin
+# G1 (docs/fuime/archive/TEEN_GROWTH_GAPS.md): warm leads sat in Redis and an admin
 # CSV. The site promised "one email when it's your turn" and nothing sent it.
 # This is that email — a login-ready link that uses the existing Login /
 # ProcessLoginService machinery, not a second auth system.

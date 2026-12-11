@@ -61,7 +61,7 @@ cd fuime
 
 - [Development Setup](/dev-docs/development.md)
 - [Fuime Operating Guide](/CLAUDE.md)
-- [Hackathon Spec](/FUIME_HACKATHON_SPEC.md)
+- [Hackathon Spec](/docs/fuime/archive/FUIME_HACKATHON_SPEC.md)
 
 ## License
 

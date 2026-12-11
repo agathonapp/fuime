@@ -3,7 +3,7 @@
 **Owner:** Banking Ops (run) · Compliance (policy) · Head of Staff (escalation)  
 **Repo:** `github.com/agathonapp/fuime`  
 **Status:** Day-1 operator runbook. Originator not yet wired — `mark_paid!` is the live path.  
-**Related:** `docs/fuime/MOR_RISK_ACCEPTANCE.md`, `PAYOUT_DESTINATION_SPEC.md`, `MOR_MIGRATION_PLAN.md` §7 Q3
+**Related:** `docs/fuime/archive/MOR_RISK_ACCEPTANCE.md`, `PAYOUT_DESTINATION_SPEC.md`, `MOR_MIGRATION_PLAN.md` §7 Q3
 
 ---
 

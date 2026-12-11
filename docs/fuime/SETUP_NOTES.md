@@ -2,6 +2,12 @@
 
 ## Handoff (most recent first)
 
+**2026-12-09: repo cleanup. This app is legacy now (banner at the top of `CLAUDE.md`).** New
+product work goes in `~/fuime-foundersweekend/fuime-platform`. This repo keeps only `main`, here and
+on GitHub. 21 unmerged branches and stashes are saved as `archive/*` tags
+(`git switch -c <name> archive/<name>` brings one back). Superseded docs moved to `docs/fuime/archive/`.
+The `upstream` remote now fetches only hackclub/hcb's `main`.
+
 **2026-11-21: on-call no longer emails anyone by default.** `FUIME_ONCALL_PAGING=true` turns
 the sweep's automatic paging back on, and `FUIME_OPS_DIGEST=true` turns the morning digest back
 on (both go on fuime-worker). The sweep still records incidents on `/admin/oncall` and pings the
@@ -81,7 +87,7 @@ about a chargeback, and a parent being able to see or delete their child's data.
    The code is deployed dead without them. `created` alone reproduces the old
    behaviour; missing `closed` silently restores the money bug in (1), and missing
    `updated` means an inquiry that escalates into a real chargeback never debits
-   at all. `docs/fuime/MOR_WEBHOOK_PASS.md` has the full list.
+   at all. `docs/fuime/archive/MOR_WEBHOOK_PASS.md` has the full list.
    Related second fix: a `warning_*` dispute is an INQUIRY and Stripe has taken
    nothing, but the handler used to debit the operator on `created` regardless.
    The debit now keys off the dispute's STATE, from whichever event carries it.
@@ -115,7 +121,7 @@ about a chargeback, and a parent being able to see or delete their child's data.
 
 **2026-09-15 — The admin console, swept. 4219 examples, 4 failures (the standing
 Apple-Silicon baseline); zero regressions across six parallel passes.**
-1. **Start at `docs/fuime/ADMIN_CONSOLE_MAP.md`.** New this session: every admin
+1. **Start at `docs/fuime/archive/ADMIN_CONSOLE_MAP.md`.** New this session: every admin
    surface classified LIVE / ORPHANED / PERMANENTLY EMPTY / UNREACHABLE with the
    grep that proves each verdict. Read it before adding or removing an admin page.
 2. **There are FOUR admin surfaces, not one, and they must agree.**
@@ -313,7 +319,7 @@ the parent's dead end after signing, and the payout-run review page.
 
 Branch `fuime/onboarding-wizard` off main (#108). `/setup` is a teen's five
 screens and `/setup/parent` a parent's three, one controller, converging on the
-same venture. The design is `docs/fuime/ONBOARDING_WIZARD_SPEC.md`; its
+same venture. The design is `docs/fuime/archive/ONBOARDING_WIZARD_SPEC.md`; its
 constraint audit ran this session and found three real bugs, all fixed and all
 worth knowing about:
 
@@ -394,7 +400,7 @@ shape. Did not flip Stripe or stand up a second Render.
 **2026-09-12 — Onboarding wizard: designed** (superseded by the entry above, which built it).
 
 Branch `fuime/onboarding-wizard` (off main #104). The design panel's synthesis is
-`docs/fuime/ONBOARDING_WIZARD_SPEC.md`; its adversarial audit did not run (usage
+`docs/fuime/archive/ONBOARDING_WIZARD_SPEC.md`; its adversarial audit did not run (usage
 limit) — run it first, then build. Standing instruction from the founder: the
 parent invite is an onboarding step but the teen keeps going and can sell while
 it is pending; the guardian is only for payouts. Sibling branch
@@ -405,7 +411,7 @@ databases `bank_test_43/44/45` exist on the local Postgres.
 
 **2026-09-11 (latest) — Onboarding Phase A: copy and routing.**
 
-Branch `fuime/onboarding-a-copy-routing`. Plan: `docs/fuime/ONBOARDING_PLAN.md`
+Branch `fuime/onboarding-a-copy-routing`. Plan: `docs/fuime/archive/ONBOARDING_PLAN.md`
 (§1–§2 the traced flows, §5 the phases). Phase A shipped: site CTA →
 `/get-started` and the L8 sweep of the five public pages (the real front door is
 `site/start.html`, not index — the plan's §1 #1 was stale); lean signup form
@@ -518,7 +524,7 @@ can run again after the checklist. Mint/remind now use `guard_write!`.
 door), Reset + seed, reminder job. Cast is `demo+…@fuime.test`. Hidden
 if Stripe is live. Staging: `FUIME_DEMO_SANDBOX=1` +
 `FUIME_DEMO_CONFIRM=yes-seed-demo-cast`. Specs lock `CHECKLIST_IDS` and
-walk every href. Pointer: `docs/fuime/TESTING_WALKTHROUGH.md`. Maya /
+walk every href. Pointer: `docs/fuime/archive/TESTING_WALKTHROUGH.md`. Maya /
 playground / `stripe_pass` / `mor_webhook_pass` still exist for slices.
 
 **2026-09-11 — Demo sandbox: test every flow without real users.**
@@ -526,7 +532,7 @@ playground / `stripe_pass` / `mor_webhook_pass` still exist for slices.
 `rake fuime:demo:seed` (then `status`, `login_code[demo+admin@fuime.test]`).
 Roster at `/admin/demo` — hidden if Stripe is live. Cast is
 `demo+…@fuime.test`. Reset is `rake fuime:demo:reset` (that cast only).
-15-minute click path: `docs/fuime/TESTING_WALKTHROUGH.md`. Specs:
+15-minute click path: `docs/fuime/archive/TESTING_WALKTHROUGH.md`. Specs:
 `demo_sandbox_spec`, `fuime_demo_sandbox_smoke_spec`. Does not invent
 Stripe money. Maya / playground / `stripe_pass` / `mor_webhook_pass` still
 exist for their slices.
@@ -537,7 +543,7 @@ A Dashboard that only forwarded `checkout.session.completed` dropped the first
 sale: the handler ignored that event (old double-post fix) and waited for
 `payment_intent.succeeded`. Either event now posts, keyed on the PaymentIntent
 id. Missed deliveries: `Fuime::MissedMorPaymentSweep`. Runbook:
-`docs/fuime/MOR_WEBHOOK_PASS.md`. Specs: `payment_webhook_handler_spec`,
+`docs/fuime/archive/MOR_WEBHOOK_PASS.md`. Specs: `payment_webhook_handler_spec`,
 `missed_mor_payment_sweep_spec`, `fuime_mor_checkout_ledger_spec`.
 `rake fuime:mor_webhook_pass:{listen,setup,charge,backfill,settle}`.
 Did not redo G1–G5. Did not touch Connect.
@@ -651,7 +657,7 @@ Specs: `spec/controllers/guardianships_render_spec.rb`,
 
 **2026-09-10 — Teen growth gap audit (docs only, no product code).**
 
-`docs/fuime/TEEN_GROWTH_GAPS.md` is the ranked punch list for "what
+`docs/fuime/archive/TEEN_GROWTH_GAPS.md` is the ranked punch list for "what
 still blocks more teenagers from getting on." Production is MoR
 (`render.yaml` `FEATURE_MERCHANT_OF_RECORD=true`); the waitlist has no
 admit path; Pro is $19.99/7% not the site's $15/4%; guardian reminders
@@ -901,7 +907,7 @@ went to the container filesystem and were destroyed every deploy. Now R2 (`S3__E
 `region: auto`; the bucket must NOT appear in the endpoint, `force_path_style` appends it).
 
 **The legal position, honestly.** There is no counsel memo. `FUIME_MOR_COUNSEL_MEMO` cites
-`docs/fuime/MOR_RISK_ACCEPTANCE.md`, which records the structure, ranks §7 Q1/Q2/Q4, and states
+`docs/fuime/archive/MOR_RISK_ACCEPTANCE.md`, which records the structure, ranks §7 Q1/Q2/Q4, and states
 that no attorney has reviewed any of it. **Q2 — the independent-contractor characterisation — is
 the sharp one and gets sharper at a 13-year floor**, because FLSA child-labor rules are far
 stricter under 14 than at 16. One paid hour with a payments attorney on Q2 is worth more than any
@@ -1197,7 +1203,7 @@ into a payment, and it is still an open decision. Engineering is still not the c
 
 **2026-08-16 — PR #68 merged and deployed; payout methods started; MoR has one gate left.**
 
-**Read `docs/fuime/PLATFORM_REVIEW.md` first** — it is the honest audit of what Fuime is and
+**Read `docs/fuime/archive/PLATFORM_REVIEW.md` first** — it is the honest audit of what Fuime is and
 is not, written today, and it names the one gap that can lose money (disputes and clawback,
 §8.5 phase 7 — still unbuilt).
 
@@ -1307,7 +1313,7 @@ seed; see `known-failures.md` for why that is recorded as weaker evidence than t
 
 
 **2026-08-14 — Phase 3: vetting is live in every model, and the launch scope is a gate.**
-Read `docs/fuime/MOR_MIGRATION_PLAN.md` **§8** first — it is new, it supersedes §5's
+Read `docs/fuime/archive/MOR_MIGRATION_PLAN.md` **§8** first — it is new, it supersedes §5's
 sequencing, and it records what the revised brief settles versus what it only assumes.
 
 **The single most important thing in this handoff: `Event#accepts_payments?` now returns
@@ -1369,7 +1375,7 @@ written after A, both fixed. All three runs and the attribution are in `known-fa
 ---
 
 **2026-08-13 — The merchant-of-record pivot starts; custody is now a flag.** Read
-`docs/fuime/MOR_MIGRATION_PLAN.md` first — it is the plan of record for this work and its §0
+`docs/fuime/archive/MOR_MIGRATION_PLAN.md` first — it is the plan of record for this work and its §0
 explains why the brief that started it was aimed at a codebase that no longer exists. Phases 1
 and 2 are done on `fuime/mor-pivot-phase1`; phases 3–7 are blocked on the four questions in
 its §7, two of which are for counsel and one for Stripe.
@@ -1800,7 +1806,7 @@ fixing three stale `logins_controller_spec` assertions that still said "HCB").
 the RP ID is baked into a credential. Untested against physical hardware.
 
 **2026-08-02 — Milestone 3 close-out.** Branch `fuime/m3-finish-brand-sweep`.
-Finished the brand sweep and wrote the missing `docs/fuime/BRAND_STRINGS.md`
+Finished the brand sweep and wrote the missing `docs/fuime/archive/BRAND_STRINGS.md`
 (read that before touching any `HCB`/`Hack Club` string — it classifies which
 are branding, which are ledger data, and which are legally required to stay).
 Disabled four surfaces that made claims Fuime cannot make — the fiscal

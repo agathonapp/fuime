@@ -30,7 +30,7 @@ class Rack::Attack
   # CF-Connecting-IP is set by Cloudflare and cannot be forged by a client whose
   # traffic goes through Cloudflare. It CAN be forged by anything that reaches the
   # Render origin directly, so this should be paired with restricting the origin
-  # to Cloudflare's ranges — see docs/fuime/PRODUCTION_READINESS.md.
+  # to Cloudflare's ranges — see docs/fuime/archive/PRODUCTION_READINESS.md.
   #
   # Even unpaired it is the safer of the two failure modes for the rules below:
   # for the webhook paths the signature check is the real authentication and a

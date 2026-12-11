@@ -77,7 +77,7 @@ module FuimeHelper
   # venture dashboard read `Event#balance_available_v2_cents` and the payouts page
   # read the payables total, and the two genuinely disagreed — see the
   # `revenue_waived` branch in FeeEngine::Create for the 4%-charged-twice bug that
-  # made them differ, and docs/fuime/MOR_MIGRATION_PLAN.md §3.4 for why the framing
+  # made them differ, and docs/fuime/archive/MOR_MIGRATION_PLAN.md §3.4 for why the framing
   # matters legally rather than cosmetically.
   #
   # Memoised per event per request: the presenter runs several aggregate queries

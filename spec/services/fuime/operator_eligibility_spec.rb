@@ -4,7 +4,7 @@ require "rails_helper"
 
 # Fuime: the launch scope, as a test rather than as a paragraph.
 #
-# docs/fuime/MOR_MIGRATION_PLAN.md §8.1 narrows Phase 1 to services, operators
+# docs/fuime/archive/MOR_MIGRATION_PLAN.md §8.1 narrows Phase 1 to services, operators
 # 16–17, and a human approving everyone. Those three constraints are not
 # preferences — each one removes a specific liability Fuime would otherwise
 # inherit as merchant of record. This file is what stops them being decorative.

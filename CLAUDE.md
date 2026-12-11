@@ -1,5 +1,28 @@
 # FUIME — Claude Code Operating Guide (Phase 0: Safe Pivot)
 
+> ## ⚠️ LEGACY CODEBASE. Read this before anything below (updated 2026-12-09)
+>
+> This repo is the old Rails app, a fork of hackclub/hcb. It exists only to keep
+> app.fuime.com and fuime.com (`site/`) running until users move to the new platform.
+> **Do not start new product work here.**
+>
+> | Where | What |
+> |---|---|
+> | `~/fuime-foundersweekend/fuime-platform` (private, agathonapp/fuime-platform) | **The new Fuime.** TypeScript monorepo: Next.js web + /admin, Drizzle/Postgres, API v1. Live on Render. New features go here. |
+> | `~/fuime-foundersweekend/fuime-app` (private, agathonapp/fuime-app) | The Expo mobile app. Talks to fuime-platform's API. |
+> | this repo | Legacy. On-call, security fixes and the marketing site only. |
+>
+> **What's out of date below:** the money model. Fuime moved from Stripe Connect (Aug)
+> to merchant-of-record (Aug–Sep) to joint accounts with a partner bank through
+> GlideSwipe (Oct–Nov). Everything below about Stripe, pooled accounts, MoR, pricing
+> and milestones is history from Aug–Sep 2026. The rules still bind any change made here:
+> Prime Directives 1–8 and L1–L8 (no bank or FDIC words without asking, guardian is the
+> legal party, no ad targeting of minors).
+>
+> **Branches:** this repo keeps only `main`. Older unmerged work is saved as tags:
+> `git tag -l 'archive/*'`; restore one with `git switch -c <name> archive/<name>`.
+> **Docs:** `docs/fuime/README.md`. Superseded docs are in `docs/fuime/archive/`.
+
 > Drop this file in the repo root as `CLAUDE.md` (or `FUIME_PLAN.md` and tell Claude Code to read it first).
 > Repo: github.com/MntRushmore/Fuime — fork of hackclub/hcb (Rails monolith, ~14k commits).
 > Goal of this phase: get the fork running, understood, de-risked, and re-pointed at
@@ -130,7 +153,7 @@ L8. **fuime.com must describe the product that exists.** Pricing (2026-09-14): *
 **Phase 0 milestones 0–6 below are DONE.** They are kept as the record of how the fork was
 de-risked, and Rules 1–8 above still bind every session. Do not start at Milestone 0.
 
-**Where the work actually is now: `docs/fuime/LAUNCH_SPEC.md` §0.5 and §5.** Read
+**Where the work actually is now: `docs/fuime/archive/LAUNCH_SPEC.md` §0.5 and §5.** Read
 `docs/fuime/README.md` first — it says which of the eight docs to trust for what, and which
 one is history rather than status.
 
@@ -146,7 +169,7 @@ webhook path, the onboarding flow, the embedded components and all ledger postin
 documentation-derived.** Finishing the `stripe listen` pass still outranks writing more
 features — and it is blocked on one thing: the Stripe CLI is logged into a Hack Club test
 account rather than Fuime's, so forwarded events would come from an account this app does
-not know. Results, remaining steps and that blocker are in `docs/fuime/EMBEDDED_CONNECT.md` §7.
+not know. Results, remaining steps and that blocker are in `docs/fuime/archive/EMBEDDED_CONNECT.md` §7.
 
 **Engineering is no longer the critical path.** The gates are a counsel memo on §1.1 and
 three unanswered questions to Stripe. Adding code does not move either.
@@ -226,7 +249,7 @@ Objective: user-visible identity becomes Fuime; internals untouched.
 - Rewrite README.md: Fuime description, quick start, AND the attribution block per Rule 7.
 - Do NOT rename: Ruby classes, DB tables/columns, routes' internal names, the HcbCode
   model, or anything in db/. (Rule 6.)
-- Deliverable addition: `docs/fuime/BRAND_STRINGS.md` listing every file touched.
+- Deliverable addition: `docs/fuime/archive/BRAND_STRINGS.md` listing every file touched.
 - Verification: rspec (some view/mailer specs assert copy — update those specs with the
   new strings, and note each in UPSTREAM_DIVERGENCE.md); manual click-through.
 

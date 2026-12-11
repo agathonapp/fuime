@@ -733,7 +733,7 @@ class Event < ApplicationRecord
   #
   # Read through Fuime::OperatorEligibility rather than directly — approval is
   # one of four conditions and the other three are not on this record.
-  # See docs/fuime/MOR_MIGRATION_PLAN.md §8.
+  # See docs/fuime/archive/MOR_MIGRATION_PLAN.md §8.
   enum :operator_vetting_status, {
     unvetted: 0,
     approved: 1,
@@ -1112,7 +1112,7 @@ class Event < ApplicationRecord
   # lines — this closes the other half, where a `true` row would make the READ
   # side count fronted money that was never posted as fronted.
   #
-  # See docs/fuime/MOR_MIGRATION_PLAN.md §1 C2.
+  # See docs/fuime/archive/MOR_MIGRATION_PLAN.md §1 C2.
   def can_front_balance?
     return false unless ::Fuime::Features.sponsor_banking?
 
@@ -1421,7 +1421,7 @@ class Event < ApplicationRecord
   # 2.9% + 30¢ rather than the family. The 30¢ is fixed, so Fuime's margin is
   # `(rate − 2.9%) × amount − 30¢` and every rate has a sale size below which it
   # is negative — $14.29 at 5%, and $300.00 at Pro's 3% (see
-  # docs/fuime/MOR_MIGRATION_PLAN.md §8.6). Teen businesses sell stickers and
+  # docs/fuime/archive/MOR_MIGRATION_PLAN.md §8.6). Teen businesses sell stickers and
   # small commissions, so without a floor the most active operators would be the
   # most expensive to serve.
   #

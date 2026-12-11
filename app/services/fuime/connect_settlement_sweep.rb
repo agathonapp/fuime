@@ -12,7 +12,7 @@
 # Fuime has no reserves and never holds the funds, so nothing may count toward a
 # balance before Stripe settles it. Correct, but it left the other half missing:
 # nothing ever created the SETTLED line, so a venture that took a payment showed
-# $0 forever. Found during the first Stripe pass (docs/fuime/STRIPE_PASS.md),
+# $0 forever. Found during the first Stripe pass (docs/fuime/archive/STRIPE_PASS.md),
 # where a real $25 charge produced cpt#3 and a balance of $0.00.
 #
 # ── When is the money "settled"? ─────────────────────────────────────────────
@@ -45,7 +45,7 @@
 #
 # Scope: the three payment-group keys (payment, Fuime fee, Stripe processing
 # fee), refund reversal lines — added after refunds were exercised for real
-# (re_3U1EHWJvQ1BSjJCo…, docs/fuime/STRIPE_PASS.md) — and the FEE REBATE that
+# (re_3U1EHWJvQ1BSjJCo…, docs/fuime/archive/STRIPE_PASS.md) — and the FEE REBATE that
 # accompanies a refund, which was missing and is why a refunded operator sat
 # permanently "in arrears" by Fuime's own cut. A refund line settles when every
 # refund balance transaction on its PaymentIntent reports "available";

@@ -8,7 +8,7 @@ require "rails_helper"
 # hackclub.com/privacy-and-terms/ and /faq to help.hcb.hackclub.com — Fuime
 # pointing its own users at another organisation's documents, which is a
 # misrepresentation and a blocker on the first real signup
-# (docs/fuime/LAUNCH_SPEC.md §1.3).
+# (docs/fuime/archive/LAUNCH_SPEC.md §1.3).
 #
 # The assertions worth having here are not "the page renders" but "the page is
 # reachable by someone who has no account" and "it never sends a user to Hack

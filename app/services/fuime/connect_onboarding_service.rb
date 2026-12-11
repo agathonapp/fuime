@@ -480,7 +480,7 @@ module Fuime
     # details and a parent typing their name, date of birth and phone number into a
     # form on a phone is measured in hundreds of students who never get to trade.
     #
-    # `docs/fuime/STRIPE_PASS.md` records that API prefill was exercised against real
+    # `docs/fuime/archive/STRIPE_PASS.md` records that API prefill was exercised against real
     # Stripe and accepted — "everything accepted except `tos_acceptance`" — so this is
     # a proven capability that was simply never wired up. Only `email` and the
     # business name were being sent.

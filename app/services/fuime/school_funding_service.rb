@@ -12,7 +12,7 @@
 # balances; applying it to a Stripe-liability connected account is an inference.
 #
 # This repo has been wrong about exactly this class of assumption twice — see the
-# bugs list in docs/fuime/STRIPE_PASS.md, both of which were invisible until code
+# bugs list in docs/fuime/archive/STRIPE_PASS.md, both of which were invisible until code
 # actually ran. Verify with `rake fuime:stripe_pass:fund` before telling a school this
 # works.
 #

@@ -11,7 +11,7 @@ require "rails_helper"
 # raised NoMethodError *after* the state transition and mailer had already run,
 # producing a 500 page carrying a green "Application approved." flash.
 #
-# See docs/fuime/DOCUSEAL_SETUP.md for turning the signing step back on.
+# See docs/fuime/archive/DOCUSEAL_SETUP.md for turning the signing step back on.
 RSpec.describe Event::ApplicationsController, type: :controller do
   include SessionSupport
 

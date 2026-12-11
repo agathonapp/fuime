@@ -7,7 +7,7 @@ require "rails_helper"
 # The original control was a redirect after profile creation — a suggestion a
 # teen could simply navigate away from. These specs assert that a minor without
 # an active guardianship is actually blocked, whatever URL they type.
-# See docs/fuime/PRODUCTION_READINESS.md §1.1.
+# See docs/fuime/archive/PRODUCTION_READINESS.md §1.1.
 RSpec.describe EventsController, type: :controller do
   include SessionSupport
 

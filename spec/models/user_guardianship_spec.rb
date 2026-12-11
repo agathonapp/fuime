@@ -3,7 +3,7 @@
 require "rails_helper"
 
 # Fuime: the age and guardianship rules that gate operating a business.
-# See docs/fuime/PRODUCTION_READINESS.md §1.1.
+# See docs/fuime/archive/PRODUCTION_READINESS.md §1.1.
 RSpec.describe User, "Fuime age and guardianship rules" do
   describe "#minor_or_unknown_age?" do
     it "is true for a minor" do

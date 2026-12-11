@@ -77,7 +77,7 @@ module FeeEngine
       #
       # Last in the method so nothing below can override it.
       #
-      # See docs/fuime/MOR_MIGRATION_PLAN.md §1 and the UPSTREAM_DIVERGENCE entry
+      # See docs/fuime/archive/MOR_MIGRATION_PLAN.md §1 and the UPSTREAM_DIVERGENCE entry
       # for 2026-08-13.
       reason = :revenue_waived if ::Fuime::VentureLedger.memo_carries_key?(canonical_transaction.memo)
 

@@ -12,7 +12,7 @@ module Fuime
   # the whole model makes, and the launch scope exists to keep the inherited
   # liability small enough to survive.
   #
-  # docs/fuime/MOR_MIGRATION_PLAN.md §8.1 fixes that scope: services only,
+  # docs/fuime/archive/MOR_MIGRATION_PLAN.md §8.1 fixes that scope: services only,
   # operators 16–17, a human approving every operator. Before this class those
   # three constraints lived in a document. A constraint that only exists in a
   # document is not a constraint, and each of these has a specific failure it
@@ -72,7 +72,7 @@ module Fuime
     # ⚠️ Monthly subscriptions are a SEPARATE thing and are not enabled by this.
     # Fuime::Offer has no recurring concept and MoR checkout is `mode: "payment"`,
     # so an operator can sell one-time access to a digital product but cannot yet
-    # bill for it monthly. See docs/fuime/MOR_RISK_ACCEPTANCE.md §5.
+    # bill for it monthly. See docs/fuime/archive/MOR_RISK_ACCEPTANCE.md §5.
     ELIGIBLE_CATEGORIES = %w[services digital].freeze
 
     # 16 by default, from the Fair Labor Standards Act rather than from product

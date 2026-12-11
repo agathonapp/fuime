@@ -5,7 +5,7 @@ module Fuime
   #
   # Fuime inherited HCB's full banking surface — ACH origination, checks, wires,
   # disbursements, donations, grants, G Suite provisioning. Fuime has no custody
-  # and no license to move money out (docs/fuime/PRODUCTION_READINESS.md §1.5),
+  # and no license to move money out (docs/fuime/archive/PRODUCTION_READINESS.md §1.5),
   # so none of it should be reachable. Previously these were "disabled" by not
   # rendering nav links, which leaves every route live to anyone who types a URL
   # — and the people typing URLs here are teenagers.
@@ -248,7 +248,7 @@ module Fuime
     #
     # Cards therefore need their own funding rail, not a flag flip — so the flag
     # here is a floor, not a green light. See #card_issuing_blocked? for why test
-    # mode is carved out, and docs/fuime/MOR_MIGRATION_PLAN.md §1 C3.
+    # mode is carved out, and docs/fuime/archive/MOR_MIGRATION_PLAN.md §1 C3.
     CARD_ISSUING_CONTROLLER_PREFIXES = [
       "stripe_cards",
       "stripe_cardholders",

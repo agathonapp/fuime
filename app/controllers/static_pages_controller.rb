@@ -104,7 +104,7 @@ class StaticPagesController < ApplicationController
   # These describe what Fuime actually does *today* — a beta in which no real
   # money moves — and their whole value is that they are true. Before Fuime
   # handles real funds they must be replaced by counsel-drafted documents
-  # (docs/fuime/LAUNCH_SPEC.md §1.3); until then, saying less and saying it
+  # (docs/fuime/archive/LAUNCH_SPEC.md §1.3); until then, saying less and saying it
   # accurately beats a template that promises a product that does not exist.
   def privacy
   end
